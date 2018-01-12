@@ -1,4 +1,4 @@
-Get User
-returns userpage template with data
+### Get User ###
+returns userpage template with data <br>
 /:username
 /:userid
